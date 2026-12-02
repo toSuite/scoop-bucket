@@ -1,12 +1,12 @@
 {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/toSuite/kage/releases/download/v0.1.1/kage_0.1.1_windows_amd64.zip",
+            "url": "https://github.com/toSuite/kage/releases/download/v0.1.2/kage_0.1.2_windows_amd64.zip",
             "bin": [
                 "kage.exe"
             ],
-            "hash": "fe90d7533ec7e31726591aaab8b5ea9c398c0b7a8686367f19ef9d21d91755d3"
+            "hash": "918eda0f07e1970c80a6be3073ef4b2aba4645a0e37b5c52af0b7782431a5ecb"
         }
     },
     "homepage": "https://github.com/toSuite/kage",
