@@ -1,0 +1,18 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/toSuite/kage/releases/download/v0.1.0/kage_0.1.0_windows_amd64.zip",
+            "bin": [
+                "kage.exe"
+            ],
+            "hash": "ae8c986deb51c35e5c2f062b50e788a41109bb76e641d3e236ab62db10546f08"
+        }
+    },
+    "homepage": "https://github.com/toSuite/kage",
+    "license": "MIT",
+    "description": "Cross-platform terminal media client for Emby / Jellyfin (MPV + Heartbeat Sync)",
+    "suggest": {
+        "mpv": "extras/mpv"
+    }
+}
